@@ -103,6 +103,7 @@ _Tools focusing specifically on vulnerabilities and SAST (Static Application Sec
 
 - **[Snyk DeepCode](https://snyk.io/platform/deepcode-ai/)** - AI-powered engine to find security flaws faster than traditional static analysis.
 - **[Semgrep AI](https://semgrep.dev)** - Combines rule-based static analysis with AI to reduce false positives in security scanning.
+- **[AI Code Detector](https://ai-code-detector.com/for-teachers)** - Detects AI-generation signals in code files with per-file scores, highlighted snippets and exportable reports; free tier for educators and reviewers.
 
 ## CLI & Local Workflows
 
