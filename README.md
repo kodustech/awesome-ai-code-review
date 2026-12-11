@@ -117,6 +117,7 @@ _Command-line tools for local reviews and "hacker" workflows._
 - **[claude-code-multi-model-review](https://github.com/baiyanmo/claude-code-multi-model-review)** - Claude Code skill that invokes multiple AI models (DeepSeek, Doubao, Qwen, OpenAI) in parallel to review git diffs with cross-validation across model outputs.
 - **[Optibot CLI](https://getoptimal.ai)** - Review uncommitted changes, branch diffs, or patch files from the terminal for GitHub & GitLab. API-key auth and stable exit codes for CI/CD (GitHub Actions, GitLab CI, Jenkins), plus token-metered security scans.
 - **[h5i](https://github.com/h5i-dev/h5i)** - Rust CLI that runs several coding agents (Claude Code, Codex) on the same task in isolated git-worktree sandboxes, has them peer-review each other, then a neutral verifier replays each candidate, runs the tests itself, and merges the one that passes. Run metadata (prompts, models, commands, logs, verdict) is versioned in the repo under refs/h5i/*.
+- **[tollbar](https://github.com/ernestojost/tollbar)** - CLI and GitHub Action that reviews a change with built-in rules (secrets, committed .env files, SQL injection, packages that don't exist on npm) and then the user's own AI (Claude Code, any CLI, an Anthropic, OpenAI, OpenRouter or Gemini key, or Ollama), with a second call that tries to disprove each finding. Runs as a git hook, a Claude Code Stop hook or in CI, and ships a reproducible benchmark (`npm run bench`).
 
 
 ## Benchmarks
