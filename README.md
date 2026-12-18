@@ -54,6 +54,8 @@ _Note: This list is not intended to compare tools; as maintainers of Kodus, we a
 
 - **[heygrc](https://heygrc.com)** GitHub App that reviews pull requests against compliance frameworks (ISO 27001, SOC 2, GDPR, EU AI Act, and more), flags changes that put a control at risk, and says what to fix, citing the control clause.
 
+- **[ReviewRouter](https://github.com/777genius/review-router-ai)** - AI code review that is free to start and self-hostable, with reviews up to 9.5x faster and 14.7x fewer tokens than a general-purpose agent (upstream OpenCodeReview benchmark). A dashboard manages review memory, skills, MCP tools and statistics.
+
 ## IDE Assistants & Copilots
 
 _Tools that integrate with editors or local environments for autocomplete, chat, and agentic coding._
