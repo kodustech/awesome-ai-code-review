@@ -67,6 +67,7 @@ _Tools that integrate with editors or local environments for autocomplete, chat,
 - **[Cline](https://github.com/cline/cline)** - Autonomous IDE agent that can create/edit files, run commands, and use the browser with user approval.
 - **[OpenCode](https://opencode.ai)** - Open-source coding agent for terminal, IDE, or desktop with multi-session workflows and broad model support.
 - **[SimpleReview](https://chromewebstore.google.com/detail/baiophhkajldflnpaaijgdigbkomkimm)** - Browser extension for in-browser visual code review. Hover any element on a live website, click "Fix it" to get AI-powered fix suggestions in a side panel.
+- **[ReMynd](https://remyndai.com)** - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Key Research & Papers
 
