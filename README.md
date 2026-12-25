@@ -54,6 +54,8 @@ _Note: This list is not intended to compare tools; as maintainers of Kodus, we a
 
 - **[heygrc](https://heygrc.com)** GitHub App that reviews pull requests against compliance frameworks (ISO 27001, SOC 2, GDPR, EU AI Act, and more), flags changes that put a control at risk, and says what to fix, citing the control clause.
 
+- **[Codebilli](https://github.com/zaynstackdev/codebilli-action)** - Open-source GitHub Action for AI code review with your own key. A second pass must prove each problem, naming the input that breaks and quoting the line that shows it, before anything is posted. At most five comments per PR.
+
 ## IDE Assistants & Copilots
 
 _Tools that integrate with editors or local environments for autocomplete, chat, and agentic coding._
