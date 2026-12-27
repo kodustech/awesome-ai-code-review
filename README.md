@@ -54,6 +54,8 @@ _Note: This list is not intended to compare tools; as maintainers of Kodus, we a
 
 - **[heygrc](https://heygrc.com)** GitHub App that reviews pull requests against compliance frameworks (ISO 27001, SOC 2, GDPR, EU AI Act, and more), flags changes that put a control at risk, and says what to fix, citing the control clause.
 
+- **[Capy Review](https://capy.ai/review)** - Reviews GitHub pull requests in a full repository checkout and posts inline findings, each with a severity, a file and line, and a failure scenario. Runs when a pull request opens, on every push, or on request.
+
 ## IDE Assistants & Copilots
 
 _Tools that integrate with editors or local environments for autocomplete, chat, and agentic coding._
@@ -125,6 +127,7 @@ _Command-line tools for local reviews and "hacker" workflows._
 - **[HumanEval](https://github.com/openai/human-eval)** - OpenAI's dataset for evaluating code generation capabilities.
 - **[ReviewBenchLite](https://www.polarity.so/research/2)** - Comprehensive evaluation of code review agents on top 100 git repos.
 - **[ShopPay Audit Benchmark](https://github.com/Dmatut7/shoppay-audit-benchmark)** - Spec-grounded benchmark for testing whether AI code review/coding agents catch business-logic defects in payment, wallet, webhook, and authorization flows.
+- **[Frontier Review](https://capy.ai/research/frontier-review)** - Benchmark by Capy that measures bugs found, precision, and price per pull request for 44 models on 60 merged pull requests from 9 open-source repositories.
 
 ---
 
