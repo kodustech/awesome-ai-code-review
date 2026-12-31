@@ -102,6 +102,7 @@ _Fundamental reading on how LLMs are transforming software engineering._
 _Tools focusing specifically on vulnerabilities and SAST (Static Application Security Testing)._
 
 - **[Snyk DeepCode](https://snyk.io/platform/deepcode-ai/)** - AI-powered engine to find security flaws faster than traditional static analysis.
+- **[SecLynx](https://seclynx.com)** - Automated cybersecurity SaaS for small businesses that flags code changes and prepares vulnerability fixes as pull requests.
 - **[Semgrep AI](https://semgrep.dev)** - Combines rule-based static analysis with AI to reduce false positives in security scanning.
 
 ## CLI & Local Workflows
